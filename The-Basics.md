@@ -4,7 +4,7 @@ Try opening up a file and putting ``print "hello!";``.
 
 Now run it with "MoonScript.py". If it said "hello!" then you made your first MoonScript program!
 
-# Explaining
+# Syntax
 
 The syntax is like this:
 
