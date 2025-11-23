@@ -1,0 +1,1 @@
+MoonScript is provided to you for free. Thank you for trying out MoonScript.
