@@ -1,4 +1,5 @@
-# Welcome to the moonscript wiki!
-## This is where you can learn MoonScript for free.
+# Welcome!
 
-To start learning, press [here](GettingStarted).
+This is the MoonScript wiki where you can learn MoonScript for free!
+
+To get started, click on "The Basics".
